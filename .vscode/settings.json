@@ -1,0 +1,4 @@
+{
+    "python.defaultInterpreterPath": "\\\\wsl$\\Ubuntu\\usr\\bin\\python3.14",
+    "python.terminal.activateEnvironment": false
+}

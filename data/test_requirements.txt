@@ -1,0 +1,10 @@
+The UAV shall maintain a cruise altitude of 500 m above ground level during all non-terminal flight phases.
+When the autopilot detects an indicated airspeed below 18 m/s, the flight controller shall increase engine throttle by 15% and simultaneously pitch the nose down by 3 degrees.
+While the landing gear is deployed, the maximum indicated airspeed shall not exceed 55 knots.
+If the primary GPS signal is lost and no secondary navigation source is available, then the UAV shall enter a predetermined holding pattern and transmit a distress beacon.
+The wing leveler shall engage automatically after 10 seconds of uncontrolled roll unless the pilot override switch is active.
+The flight control system shall limit the maximum angle of attack to 12 degrees during all phases of flight.
+When the battery voltage drops below 14.0 V, the UAV shall immediately return to the home waypoint.
+The autopilot shall maintain heading within plus or minus 2 degrees of the commanded heading during cruise.
+While operating in manual override mode, the flight control module shall disable all automated stability augmentation functions.
+Where an external payload is attached, the flight controller shall recalculate the center of gravity and adjust trim settings before takeoff.

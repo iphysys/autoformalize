@@ -1,0 +1,217 @@
+[
+  {
+    "obligation_id": "OBL-0001",
+    "source_clause_id": "S0.C1",
+    "slots": {
+      "scope": null,
+      "condition": null,
+      "subject": "The UAV",
+      "timing": null,
+      "action": "shall maintain",
+      "obj": "a cruise altitude of 500 m above ground level",
+      "constraint": null
+    },
+    "canonical_string": "The UAV shall maintain a cruise altitude of 500 m above ground level",
+    "modal": "shall",
+    "quality_flags": []
+  },
+  {
+    "obligation_id": "OBL-0002",
+    "source_clause_id": "S1.C1",
+    "slots": {
+      "scope": null,
+      "condition": null,
+      "subject": "the flight controller",
+      "timing": "by 15 %",
+      "action": "shall increase",
+      "obj": "engine throttle",
+      "constraint": null
+    },
+    "canonical_string": "the flight controller shall by 15 % increase engine throttle",
+    "modal": "shall",
+    "quality_flags": []
+  },
+  {
+    "obligation_id": "OBL-0003",
+    "source_clause_id": "S1.C2",
+    "slots": {
+      "scope": null,
+      "condition": null,
+      "subject": null,
+      "timing": "by 3 degrees",
+      "action": "pitch",
+      "obj": null,
+      "constraint": null
+    },
+    "canonical_string": "THE_SYSTEM shall by 3 degrees pitch",
+    "modal": "shall",
+    "quality_flags": [
+      "modal_inferred",
+      "no_subject"
+    ]
+  },
+  {
+    "obligation_id": "OBL-0004",
+    "source_clause_id": "S2.C1",
+    "slots": {
+      "scope": null,
+      "condition": "While the landing gear is deployed",
+      "subject": "While the landing gear is deployed , the maximum indicated airspeed",
+      "timing": null,
+      "action": "shall not exceed",
+      "obj": "55 knots",
+      "constraint": null
+    },
+    "canonical_string": "[While the landing gear is deployed] While the landing gear is deployed , the maximum indicated airspeed shall not exceed 55 knots",
+    "modal": "shall not",
+    "quality_flags": []
+  },
+  {
+    "obligation_id": "OBL-0005",
+    "source_clause_id": "S3.C1",
+    "slots": {
+      "scope": null,
+      "condition": "If the primary global positioning system signal is lost and no secondary navigation source is available",
+      "subject": "the UAV",
+      "timing": null,
+      "action": "shall enter",
+      "obj": "a predetermined holding pattern",
+      "constraint": null
+    },
+    "canonical_string": "[If the primary global positioning system signal is lost and no secondary navigation source is available] the UAV shall enter a predetermined holding pattern",
+    "modal": "shall",
+    "quality_flags": []
+  },
+  {
+    "obligation_id": "OBL-0006",
+    "source_clause_id": "S3.C2",
+    "slots": {
+      "scope": null,
+      "condition": "If the primary global positioning system signal is lost and no secondary navigation source is available",
+      "subject": "the UAV",
+      "timing": null,
+      "action": "transmit",
+      "obj": "a distress beacon",
+      "constraint": null
+    },
+    "canonical_string": "[If the primary global positioning system signal is lost and no secondary navigation source is available] the UAV shall transmit a distress beacon",
+    "modal": "shall",
+    "quality_flags": [
+      "modal_inferred"
+    ]
+  },
+  {
+    "obligation_id": "OBL-0007",
+    "source_clause_id": "S4.C1",
+    "slots": {
+      "scope": null,
+      "condition": "unless the pilot override switch is active",
+      "subject": "The wing leveler",
+      "timing": "after 10 seconds of uncontrolled roll",
+      "action": "shall engage",
+      "obj": null,
+      "constraint": null
+    },
+    "canonical_string": "[unless the pilot override switch is active] The wing leveler shall after 10 seconds of uncontrolled roll engage",
+    "modal": "shall",
+    "quality_flags": []
+  },
+  {
+    "obligation_id": "OBL-0008",
+    "source_clause_id": "S5.C1",
+    "slots": {
+      "scope": null,
+      "condition": null,
+      "subject": "The flight control system",
+      "timing": "to 12 degrees",
+      "action": "shall limit",
+      "obj": "the maximum angle of attack",
+      "constraint": null
+    },
+    "canonical_string": "The flight control system shall to 12 degrees limit the maximum angle of attack",
+    "modal": "shall",
+    "quality_flags": []
+  },
+  {
+    "obligation_id": "OBL-0009",
+    "source_clause_id": "S6.C1",
+    "slots": {
+      "scope": null,
+      "condition": null,
+      "subject": "the UAV",
+      "timing": "immediately",
+      "action": "shall return",
+      "obj": null,
+      "constraint": null
+    },
+    "canonical_string": "the UAV shall immediately return",
+    "modal": "shall",
+    "quality_flags": []
+  },
+  {
+    "obligation_id": "OBL-0010",
+    "source_clause_id": "S7.C1",
+    "slots": {
+      "scope": null,
+      "condition": null,
+      "subject": "The autopilot",
+      "timing": null,
+      "action": "shall maintain",
+      "obj": null,
+      "constraint": null
+    },
+    "canonical_string": "The autopilot shall maintain",
+    "modal": "shall",
+    "quality_flags": []
+  },
+  {
+    "obligation_id": "OBL-0011",
+    "source_clause_id": "S8.C1",
+    "slots": {
+      "scope": null,
+      "condition": "While operating in manual override mode",
+      "subject": "the flight control module",
+      "timing": null,
+      "action": "shall disable",
+      "obj": "all automated stability augmentation functions",
+      "constraint": null
+    },
+    "canonical_string": "[While operating in manual override mode] the flight control module shall disable all automated stability augmentation functions",
+    "modal": "shall",
+    "quality_flags": []
+  },
+  {
+    "obligation_id": "OBL-0012",
+    "source_clause_id": "S9.C1",
+    "slots": {
+      "scope": null,
+      "condition": null,
+      "subject": "the flight controller",
+      "timing": null,
+      "action": "shall recalculate",
+      "obj": "the center of gravity trim settings",
+      "constraint": null
+    },
+    "canonical_string": "the flight controller shall recalculate the center of gravity trim settings",
+    "modal": "shall",
+    "quality_flags": []
+  },
+  {
+    "obligation_id": "OBL-0013",
+    "source_clause_id": "S9.C2",
+    "slots": {
+      "scope": null,
+      "condition": null,
+      "subject": "the flight controller",
+      "timing": null,
+      "action": "adjust",
+      "obj": "trim settings",
+      "constraint": null
+    },
+    "canonical_string": "the flight controller shall adjust trim settings",
+    "modal": "shall",
+    "quality_flags": [
+      "modal_inferred"
+    ]
+  }
+]
